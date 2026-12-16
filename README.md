@@ -8,11 +8,11 @@ I'm Rafael Casella, a finance professional moving into data. [Portfolio site](ht
 
 ## Projects
 
-| # | Project | What it shows | Stack | Live demo |
+| # | Project | What it shows | Stack |
 |---|---|---|---|---|
-| 1 | [**Budget planning dashboard**](<Projeto orçamento>) | An annual budget moved from spreadsheets to an automated pipeline: budget vs. actual, cash projection and what-if scenarios (construction delay, sales curve). | Python · Streamlit · Pandas · Plotly · SQLite | URL_DO_APP |
-| 2 | [**Launch sales curve and feasibility simulator**](<Projeto Curva vendas>) | Sales curve of a new development projected from past launches, a 167-month cash flow, and NPV, IRR and payback with a sensitivity grid. | Python · Streamlit · Pandas · NumPy · Plotly | URL_DO_APP |
-| 3 | [**Revenue schedule and new-launch planning**](<Cronograma de receitas>) | Monthly receipts of a portfolio from 2026 to 2050, gaps without receipts, and simulated launches to fill them. | Python · Streamlit · Pandas · Plotly · SQLite | URL_DO_APP |
+| 1 | [**Budget planning dashboard**](<Projeto orçamento>) | An annual budget moved from spreadsheets to an automated pipeline: budget vs. actual, cash projection and what-if scenarios (construction delay, sales curve). | Python · Streamlit · Pandas · Plotly · SQLite | [URL_DO_APP](https://fpaorcamento.streamlit.app/) |
+| 2 | [**Launch sales curve and feasibility simulator**](<Projeto Curva vendas>) | Sales curve of a new development projected from past launches, a 167-month cash flow, and NPV, IRR and payback with a sensitivity grid. | Python · Streamlit · Pandas · NumPy · Plotly | [URL_DO_APP](https://curvadevendas.streamlit.app/) |
+| 3 | [**Revenue schedule and new-launch planning**](<Cronograma de receitas>) | Monthly receipts of a portfolio from 2026 to 2050, gaps without receipts, and simulated launches to fill them. | Python · Streamlit · Pandas · Plotly · SQLite | [URL_DO_APP](https://cronogramareceitas.streamlit.app/) |
 | 4 | [**Does an LSTM beat a naive baseline?**](<Stock Price Prediction LSTM>) | A strict re-evaluation of an LSTM on four Brazilian oil stocks: clean validation, baselines, seeds and rolling-origin tests. The corrected LSTM matches the naive forecast (1.62% MAPE); the original approach was about 5x worse. | Python · TensorFlow/Keras · scikit-learn · SciPy | n/a |
 | 5 | [**Customer churn: what a logistic regression misses**](Churn) | Held-out evaluation and cross-validation of a churn analysis, SQL exploration, and step effects a linear model cannot describe. | Python · scikit-learn · statsmodels · SQL | n/a |
 | 6 | [**Credit score regression: what a 79.5% R² hides**](<Credit Score>) | An audit that found 96% of the rows were repeats and a score that is a lookup on one column; re-evaluated by profile against baselines. | Python · scikit-learn · Pandas | n/a |
