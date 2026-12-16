@@ -8,7 +8,7 @@ I'm Rafael Casella, a finance professional moving into data. [Portfolio site](ht
 
 ## Projects
 
-| # | Project | What it shows | Stack |
+| # | Project | What it shows | Stack | |
 |---|---|---|---|---|
 | 1 | [**Budget planning dashboard**](<Projeto orçamento>) | An annual budget moved from spreadsheets to an automated pipeline: budget vs. actual, cash projection and what-if scenarios (construction delay, sales curve). | Python · Streamlit · Pandas · Plotly · SQLite | [URL_DO_APP](https://fpaorcamento.streamlit.app/) |
 | 2 | [**Launch sales curve and feasibility simulator**](<Projeto Curva vendas>) | Sales curve of a new development projected from past launches, a 167-month cash flow, and NPV, IRR and payback with a sensitivity grid. | Python · Streamlit · Pandas · NumPy · Plotly | [URL_DO_APP](https://curvadevendas.streamlit.app/) |
